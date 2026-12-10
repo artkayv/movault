@@ -17,17 +17,17 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 Explore the Movault interface and its features.
 
-![Movault Home](docs/images/home.png)
+![Movault Home](docs/images/home.jpg)
 
-![Movault Discover](docs/images/discover.png)
+![Movault Discover](docs/images/discover.jpg)
 
-![Movault Details](docs/images/details.png)
+![Movault Details](docs/images/metadata.jpg)
 
-![Movault Player](docs/images/player.png)
+![Movault Player](docs/images/stream.jpg)
 
-![Movault Reels](docs/images/reels.png)
+![Movault History](docs/images/history.jpg)
 
-![Movault Settings](docs/images/settings.png)
+![Movault Settings](docs/images/settings.jpg)
 
 ---
 
