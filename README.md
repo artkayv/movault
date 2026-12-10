@@ -16,19 +16,47 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 ## Showcase
 
-Explore the Movault interface and its features. Click any image to view it in full size.
+<details>
+<summary>Home Screen</summary>
 
-[![Movault Home](docs/images/home.jpg)](docs/images/home.jpg)
+![Home Screen](docs/images/home.jpg)
 
-[![Movault Discover](docs/images/discover.jpg)](docs/images/discover.jpg)
+</details>
 
-[![Movault Details](docs/images/metadata.jpg)](docs/images/metadata.jpg)
+<details>
+<summary>Discover Screen</summary>
 
-[![Movault Player](docs/images/stream.jpg)](docs/images/stream.jpg)
+![Discover Screen](docs/images/discover.jpg)
 
-[![Movault History](docs/images/history.jpg)](docs/images/history.jpg)
+</details>
 
-[![Movault Settings](docs/images/settings.jpg)](docs/images/settings.jpg)
+<details>
+<summary>Metadata Screen</summary>
+
+![Metadata Screen](docs/images/metadata.jpg)
+
+</details>
+
+<details>
+<summary>Streaming Screen</summary>
+
+![Streaming Screen](docs/images/stream.jpg)
+
+</details>
+
+<details>
+<summary>Watch History</summary>
+
+![Watch History](docs/images/history.jpg)
+
+</details>
+
+<details>
+<summary>Settings Screen</summary>
+
+![Settings Screen](docs/images/settings.jpg)
+
+</details>
 
 ---
 
