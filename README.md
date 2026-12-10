@@ -1,3 +1,4 @@
+
 # Movault
 
 ### Your Entertainment, Your Way.
@@ -15,19 +16,19 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 ## Showcase
 
-Explore the Movault interface and its features.
+Explore the Movault interface and its features. Click any image to view it in full size.
 
-![Movault Home](docs/images/home.jpg)
+[![Movault Home](docs/images/home.jpg)](docs/images/home.jpg)
 
-![Movault Discover](docs/images/discover.jpg)
+[![Movault Discover](docs/images/discover.jpg)](docs/images/discover.jpg)
 
-![Movault Details](docs/images/metadata.jpg)
+[![Movault Details](docs/images/metadata.jpg)](docs/images/metadata.jpg)
 
-![Movault Player](docs/images/stream.jpg)
+[![Movault Player](docs/images/stream.jpg)](docs/images/stream.jpg)
 
-![Movault History](docs/images/history.jpg)
+[![Movault History](docs/images/history.jpg)](docs/images/history.jpg)
 
-![Movault Settings](docs/images/settings.jpg)
+[![Movault Settings](docs/images/settings.jpg)](docs/images/settings.jpg)
 
 ---
 
@@ -54,6 +55,7 @@ Always download Movault from the official release page.
 - Subtitle support
 - Watch history
 - Reels
+- Ad-free experience
 - Android TV support
 - Casting support
 
