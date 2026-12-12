@@ -99,21 +99,28 @@ Feature availability may vary depending on the application version, device compa
 
 ---
 
+
 ## ![Reports_and_Feedback](https://img.shields.io/badge/REPORTS_%26_FEEDBACK-Help_Improve_Movault-E05D44?style=flat-square&logo=github&logoColor=white)
 
-Found a bug, have a feature idea, or want to share your experience with Movault?
+Have you encountered a bug, experienced an issue, have a feature suggestion, or simply want to share your thoughts about Movault?
 
-Your feedback helps improve the application and makes future updates better.
+We welcome bug reports, feature requests, and general feedback. Your input helps us identify problems, improve existing features, and make Movault better.
 
-[![Bug Report](https://img.shields.io/badge/BUG_REPORT-Report_an_Issue-E05D44?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
-[![Feature Request](https://img.shields.io/badge/FEATURE_REQUEST-Suggest_a_Feature-8957E5?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
-[![General Feedback](https://img.shields.io/badge/GENERAL_FEEDBACK-Share_Your_Thoughts-2F81F7?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
+### Before Submitting
 
-For reporting guidelines and copy-ready templates, see:
+Please read the **Feedback Guide** first. It contains instructions, reporting guidelines, and copy-ready templates to help you prepare your feedback.
 
-[![Feedback Guide](https://img.shields.io/badge/FEEDBACK_GUIDE-Read_FEEDBACK.md-238636?style=flat-square&logo=markdown&logoColor=white)](FEEDBACK.md)
+[![Read Feedback Guide](https://img.shields.io/badge/READ_FEEDBACK.md-Reporting_Guide_%26_Templates-238636?style=for-the-badge&logo=markdown&logoColor=white)](FEEDBACK.md)
 
-If you're enjoying Movault, consider sharing it with your friends and family. Sharing Movault helps more people discover the application.
+### Submit Your Report
+
+After reviewing the guide and preparing your report, you can submit it through the official GitHub Issues page.
+
+[![Submit a Report](https://img.shields.io/badge/SUBMIT_A_REPORT-GitHub_Issues-E05D44?style=for-the-badge&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
+
+**Note:** Please check existing reports before creating a new issue to avoid duplicates.
+
+If you're enjoying Movault, consider sharing it with your friends and family. Your support and feedback are appreciated!
 
 ---
 
