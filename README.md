@@ -5,8 +5,8 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/artkayv/movault?style=flat-square&label=Latest%20Release)](https://github.com/artkayv/movault/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/artkayv/movault/total?style=flat-square&label=Downloads)](https://github.com/artkayv/movault/releases)
-[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
-[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
+[![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
 Movault is an Android entertainment application designed to provide a convenient media discovery and playback experience.
 
@@ -14,7 +14,7 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 ---
 
-## Showcase
+## ![Showcase](https://img.shields.io/badge/SHOWCASE-Application_Preview-2F81F7?style=flat-square&logo=googlephotos&logoColor=white)
 
 <details>
 <summary>Home Screen</summary>
@@ -60,19 +60,19 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 ---
 
-## Download
+## ![Download](https://img.shields.io/badge/DOWNLOAD-Get_Movault-238636?style=flat-square&logo=android&logoColor=white)
 
 Get the latest official version of Movault.
 
-[![Download Movault](https://img.shields.io/badge/DOWNLOAD_MOVault-Latest_Release-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/artkayv/movault/releases/latest)
+[![Download Movault](https://img.shields.io/badge/DOWNLOAD_MOVAULT-Latest_Release-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/artkayv/movault/releases/latest)
 
 [View All Releases](https://github.com/artkayv/movault/releases)
 
-Always download Movault from the official release page.
+Always download Movault from the official release page. Scroll down to the **Assets** section and download the APK. Open the downloaded file and follow the installation instructions. If prompted, allow installation from that source.
 
 ---
 
-## Features
+## ![Features](https://img.shields.io/badge/FEATURES-What_Movault_Offers-8957E5?style=flat-square&logo=sparkles&logoColor=white)
 
 - Movie and TV series discovery
 - Smart search and search suggestions
@@ -91,7 +91,7 @@ Feature availability may vary depending on the application version, device compa
 
 ---
 
-## Compatibility
+## ![Compatibility](https://img.shields.io/badge/COMPATIBILITY-Supported_Devices-0078D4?style=flat-square&logo=android&logoColor=white)
 
 - Android smartphones
 - Android tablets
@@ -99,7 +99,25 @@ Feature availability may vary depending on the application version, device compa
 
 ---
 
-## Third-Party Streaming Sources
+## ![Reports_and_Feedback](https://img.shields.io/badge/REPORTS_%26_FEEDBACK-Help_Improve_Movault-E05D44?style=flat-square&logo=github&logoColor=white)
+
+Found a bug, have a feature idea, or want to share your experience with Movault?
+
+Your feedback helps improve the application and makes future updates better.
+
+[![Bug Report](https://img.shields.io/badge/BUG_REPORT-Report_an_Issue-E05D44?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
+[![Feature Request](https://img.shields.io/badge/FEATURE_REQUEST-Suggest_a_Feature-8957E5?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
+[![General Feedback](https://img.shields.io/badge/GENERAL_FEEDBACK-Share_Your_Thoughts-2F81F7?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault/issues)
+
+For reporting guidelines and copy-ready templates, see:
+
+[![Feedback Guide](https://img.shields.io/badge/FEEDBACK_GUIDE-Read_FEEDBACK.md-238636?style=flat-square&logo=markdown&logoColor=white)](FEEDBACK.md)
+
+If you're enjoying Movault, consider sharing it with your friends and family. Sharing Movault helps more people discover the application.
+
+---
+
+## ![Streaming_Sources](https://img.shields.io/badge/STREAMING_SOURCES-Third--Party_Services-0A9396?style=flat-square&logo=playcircle&logoColor=white)
 
 Movault does not host, upload, store, or operate its own video streaming library.
 
@@ -113,7 +131,7 @@ Movault does not claim ownership of third-party video content or the intellectua
 
 ---
 
-## Copyright and DMCA Policy
+## ![Copyright](https://img.shields.io/badge/COPYRIGHT-Intellectual_Property-6E7781?style=flat-square&logo=creativecommons&logoColor=white)
 
 Movault respects copyright and intellectual property rights.
 
@@ -133,7 +151,7 @@ This policy does not limit or waive any rights or obligations under applicable c
 
 ---
 
-## Support Movault
+## ![Support](https://img.shields.io/badge/SUPPORT_MOVAULT-Support_Development-F4B740?style=flat-square&logo=githubsponsors&logoColor=white)
 
 Movault is free to use. Development, maintenance, and improvements require time and resources.
 
@@ -141,13 +159,13 @@ If you enjoy using Movault and would like to support its continued development, 
 
 **Support is entirely optional. Any amount is appreciated.**
 
-[![Support Movault](https://img.shields.io/badge/SUPPORT_MOVault-GIVE_A_TIP-F4B740?style=for-the-badge)](https://ganknow.com/artkayv/tip)
+[![Support Movault](https://img.shields.io/badge/SUPPORT_MOVAULT-GIVE_A_TIP-F4B740?style=for-the-badge)](https://ganknow.com/artkayv/tip)
 
 Movault is not for sale. Be cautious of individuals or websites claiming to sell the application. Only trust official Movault release channels.
 
 ---
 
-## Credits and Acknowledgments
+## ![Credits](https://img.shields.io/badge/CREDITS-Acknowledgments-7F52FF?style=flat-square&logo=opensourceinitiative&logoColor=white)
 
 - [Kotlin](https://kotlinlang.org/) — Primary application programming language.
 - [Android Jetpack](https://developer.android.com/jetpack) — Android application architecture and development components.
@@ -159,7 +177,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ---
 
-## Privacy and Security
+## ![Privacy](https://img.shields.io/badge/PRIVACY_%26_SECURITY-Your_Privacy_Matters-238636?style=flat-square&logo=shieldsdotio&logoColor=white)
 
 Movault may communicate with its own services and integrated third-party services to provide application functionality.
 
@@ -167,17 +185,21 @@ Third-party services may have independent privacy policies and data-handling pra
 
 ---
 
-## Official Links
+## ![Official_Links](https://img.shields.io/badge/OFFICIAL_LINKS-Movault_Resources-181717?style=flat-square&logo=github&logoColor=white)
 
-- **Official Releases:** [GitHub Releases](https://github.com/artkayv/movault/releases)
-- **Latest Version:** [Download Latest](https://github.com/artkayv/movault/releases/latest)
-- **Support:** [Ganknow](https://ganknow.com/artkayv/tip)
-- **Repository:** [GitHub](https://github.com/artkayv/movault)
+[![Repository](https://img.shields.io/badge/GITHUB-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/artkayv/movault)
+[![Releases](https://img.shields.io/badge/DOWNLOAD-Official_Releases-2F81F7?style=flat-square&logo=android&logoColor=white)](https://github.com/artkayv/movault/releases)
+[![Feedback](https://img.shields.io/badge/FEEDBACK-Report_or_Suggest-8957E5?style=flat-square&logo=github&logoColor=white)](FEEDBACK.md)
+[![Support](https://img.shields.io/badge/SUPPORT-Give_a_Tip-F4B740?style=flat-square)](https://ganknow.com/artkayv/tip)
 
 ---
+
+<div align="center">
 
 **Movault**
 
 *Discover. Explore. Enjoy.*
 
 © Movault. All rights reserved.
+
+</div>
