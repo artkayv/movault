@@ -20,47 +20,13 @@ Discover movies and television series, explore different genres, and enjoy an in
 
 ## ![SHOWCASE](https://img.shields.io/badge/SHOWCASE-2F81F7?style=for-the-badge&logo=googlephotos&logoColor=white)
 
-<details>
-<summary>Home Screen</summary>
+| Home | Discover | Metadata |
+| :---: | :---: | :---: |
+| <img src="docs/images/home.jpg" alt="Home Screen" width="250"/> | <img src="docs/images/discover.jpg" alt="Discover Screen" width="250"/> | <img src="docs/images/metadata.jpg" alt="Metadata Screen" width="250"/> |
 
-![Home Screen](docs/images/home.jpg)
-
-</details>
-
-<details>
-<summary>Discover Screen</summary>
-
-![Discover Screen](docs/images/discover.jpg)
-
-</details>
-
-<details>
-<summary>Metadata Screen</summary>
-
-![Metadata Screen](docs/images/metadata.jpg)
-
-</details>
-
-<details>
-<summary>Streaming Screen</summary>
-
-![Streaming Screen](docs/images/stream.jpg)
-
-</details>
-
-<details>
-<summary>Watch History</summary>
-
-![Watch History](docs/images/history.jpg)
-
-</details>
-
-<details>
-<summary>Settings Screen</summary>
-
-![Settings Screen](docs/images/settings.jpg)
-
-</details>
+| Streaming | Watch History | Settings |
+| :---: | :---: | :---: |
+| <img src="docs/images/stream.jpg" alt="Streaming Screen" width="250"/> | <img src="docs/images/history.jpg" alt="Watch History" width="250"/> | <img src="docs/images/settings.jpg" alt="Settings Screen" width="250"/> |
 
 ---
 
