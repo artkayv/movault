@@ -28,15 +28,34 @@ Movault is a free, ad-free Android app for discovering and watching movies, TV s
 <br />
 
 <div align="center">
-
-| Home | Search | Metadata | Live TV |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/images/home.jpg" alt="Home Screen" width="190" /> | <img src="docs/images/search.jpg" alt="Search Screen" width="190" /> | <img src="docs/images/metadata.jpg" alt="Metadata Screen" width="190" /> | <img src="docs/images/live.jpg" alt="Live TV Screen" width="190" /> |
-
-| Reels | Library | Settings |
-| :---: | :---: | :---: |
-| <img src="docs/images/reels.jpg" alt="Reels Screen" width="190" /> | <img src="docs/images/library.jpg" alt="Library Screen" width="190" /> | <img src="docs/images/settings.jpg" alt="Settings Screen" width="190" /> |
-
+<table>
+  <tr>
+    <th colspan="2" width="25%" align="center">Home</th>
+    <th colspan="2" width="25%" align="center">Search</th>
+    <th colspan="2" width="25%" align="center">Metadata</th>
+    <th colspan="2" width="25%" align="center">Live TV</th>
+  </tr>
+  <tr>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/home.jpg" alt="Home Screen" width="185" /></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/search.jpg" alt="Search Screen" width="185" /></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/metadata.jpg" alt="Metadata Screen" width="185" /></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/live.jpg" alt="Live TV Screen" width="185" /></td>
+  </tr>
+  <tr>
+    <td width="12.5%"></td>
+    <th colspan="2" width="25%" align="center">Reels</th>
+    <th colspan="2" width="25%" align="center">Library</th>
+    <th colspan="2" width="25%" align="center">Settings</th>
+    <td width="12.5%"></td>
+  </tr>
+  <tr>
+    <td width="12.5%"></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/reels.jpg" alt="Reels Screen" width="185" /></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/library.jpg" alt="Library Screen" width="185" /></td>
+    <td colspan="2" width="25%" align="center"><img src="docs/images/settings.jpg" alt="Settings Screen" width="185" /></td>
+    <td width="12.5%"></td>
+  </tr>
+</table>
 </div>
 
 <br />
